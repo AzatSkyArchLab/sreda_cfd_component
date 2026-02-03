@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# PyTest
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# OpenFOAM case results
+cases/*/[1-9]*
+cases/*/constant/polyMesh/
+cases/*/processor*/
+cases/*/dynamicCode/
+cases/*/postProcessing/
+*.foam
+*.OpenFOAM
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.orig

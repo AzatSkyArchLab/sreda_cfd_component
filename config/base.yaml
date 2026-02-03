@@ -1,0 +1,17 @@
+project:
+  name: "cfd-platform"
+  version: "0.1.0"
+
+solver:
+  type: "openfoam"
+  version: "13"
+  work_dir: "/opt/cfd-platform/cases"
+
+mesh:
+  defaults:
+    cell_size: 5.0
+    max_cells: 3000000
+
+api:
+  host: "0.0.0.0"
+  port: 8765

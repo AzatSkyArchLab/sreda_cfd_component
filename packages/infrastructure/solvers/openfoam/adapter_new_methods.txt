@@ -1,0 +1,37 @@
+
+    def _create_physical_properties(self, case_dir: Path):
+        """constant/physicalProperties"""
+        content = """/*--------------------------------*- C++ -*----------------------------------*\\
+FoamFile
+{
+    format      ascii;
+    class       dictionary;
+    object      physicalProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+viscosityModel  Newtonian;
+
+nu              1.5e-05;
+
+// ************************************************************************* //
+"""
+        Path(case_dir / "constant" / "physicalProperties").write_text(content)
+    
+    def _create_momentum_transport(self, case_dir: Path):
+        """constant/momentumTransport"""
+        content = """/*--------------------------------*- C++ -*----------------------------------*\\
+FoamFile
+{
+    format      ascii;
+    class       dictionary;
+    object      momentumTransport;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+simulationType  laminar;
+
+// ************************************************************************* //
+"""
+        Path(case_dir / "constant" / "momentumTransport").write_text(content)
+
